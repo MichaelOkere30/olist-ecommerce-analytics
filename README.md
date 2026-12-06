@@ -132,7 +132,7 @@ Design choices:
 
 ## Assumptions and Limitations
 
-- The Olist dataset has no cost data, so **Gross Profit** is a simplified measure. *(Add your exact definition here.)*
+- The Olist dataset has no cost data, so **Gross Profit** is a simplified measure.
 - **CLV** is calculated as historical total spend per customer (`price + freight_value`), not a predictive model.
 - QoQ comparisons for the most recent quarter may be affected by partial-quarter data.
 - Data covers 2016–2018 only.
